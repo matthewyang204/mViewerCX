@@ -53,3 +53,16 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# macOS annoying stuff
+.DS_Store
+._*
+
+# IDE stuff
+.idea/
+.vscode/
+
+# Build stuff for TI-Nspire
+*.elf
+*.tns
+*.zehn
