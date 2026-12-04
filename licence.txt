@@ -1,0 +1,4 @@
+mViewer code	: GPL v 2.0
+zlib library	: zlib licence
+libpng library	: zlib licence
+lipjpeg library	: libjpeg licence

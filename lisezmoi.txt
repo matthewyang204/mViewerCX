@@ -1,0 +1,302 @@
++------------------------+
+| mViewer CX Edition 4.1 |
++------------------------+
+
+
+Introduction:
+------------
+
+mViewer est un lecteur d'images destiné
+à être utilisé avec Ndless 3.1 ou compatible sur TI-Nspire CX ou TI-Nspire CX CAS.
+
+
+Fonctionnalités:
+---------------
+
+- parcours de tout le système de fichier Nspire
+- scrolling
+- zoom out/in
+- réglage de la luminosité ou du contraste
+- lecture des BMP
+- lecture des PNG
+- lecture des JPEG
+- module résident (TSR), permettant de lancer mViewer depuis n'importe quel document Nspire en tapant mv() ou mvl()
+
+
+Installation basique: (sans le module résident)
+--------------------
+1) Envoyer le document "mviewer_cx.tns" à votre TI-Nspire (dans n'importe quel dossier)
+2) Lancer mviewer une 1ère fois pour terminer l'installation
+
+
+Installation avancée: (avec le module résident)
+--------------------
+1) Envoyer le document "mviewer_cx.tns" dans le dossier "/ndless/startup" de votre TI-Nspire (créer les dossiers si nécessaire)
+2) Redémarrer la calculatrice en enfonçant le bouton 'reset'.
+
+
+Touches de contrôle du navigateur de fichiers:
+---------------------------------------------
+
+- change le fichier/dossier sélectionné:
+	* touches fléchées haut/bas
+	* touches numériques 8/2
+	* zones de contact tactiles haut/bas (inutile de presser)
+
+- validation de la sélection (ouvre le dossier ou fichier sélectionné):
+	* touche enter
+	* touche return
+	* touche clic
+	* touche fléchée droite
+	* touches numériques 5/6
+	* zone de contact tactile droite (inutile de presser)
+
+- ouvre le dossier parent:
+	* touche flécher gauche
+	* touche numérique 4
+	* zone de contact tactile gauche (inutile de presser)
+
+- quitte le navigateur et retourne à l'OS:
+	* touche esc
+
+
+Touches de contrôle du Viewer:
+-----------------------------
+
+- scroll progressif de l' image:
+	* touches fléchées haut/bas/droite/gauche
+	* touches numériques 1/2/3/4/6/7/8/9
+
+- scroll direct de l'image de la largeur/hauteur de l'écran:
+	* touche numérique 5 + touches fléchées haut/bas/droite/gauche
+	* touche clic + touches fléchées haut/bas/droite/gauche
+	* touche clic + touches numériques 1/2/3/4/6/7/8/9
+	* touche numérique 5 + touches numériques 1/2/3/4/6/7/8/9
+
+- scroll tactile:
+	* glisser/déposer sur le pavé tactile (sans pression)
+
+- quitte le viewer et retourne au navigateur:
+	* touche esc
+
+- augmente le contraste:
+	* touche "+"
+
+- diminue le contraste:
+	* touche "-"
+
+- zoom in progressif:
+	* touche "*"
+	* touche numerique 5
+	* touche clic
+
+- zoom out progressif:
+	* touche "/"
+
+- extinction/rallumage d'urgence de l'écran
+	* touche "ctrl"
+
+
+Utilisation:
+-----------
+
+Vous devez envoyer des images dans n'importe quel dossier.
+
+Avant de les envoyer, il faut changer leur extension en "tns" (document Nspire).
+
+Par exemple, le fichier "home.bmp" peut être renommé en "home.tns" ou mieux "home.bmp.tns".
+Le fichier "root.png" peut être renommé en "root.tns" ou mieux "root.png.tns".
+
+Vous pouvez avoir besoin de personnaliser les paramètres d'affichage de vos dossiers
+pour que votre OS vous laisse voir les extensions.
+
+
+Vous pouvez alors utiliser mViewer de 3 façons différentes:
+- lancer mViewer, rechercher l'image voulue avec le navigateur intégré et l'ouvrir
+- ouvrir directement l'image voulue depuis le navigateur de fichiers TI-Nspire
+- taper mv() dans un document TI-Nspire ou mvl() pour réouvrir directement la dernière image
+
+
+Formats d'image supportés:
+-------------------------
+* Type: BMP
+	- RGB, palette indexée
+	- 1, 2, 3, 8, 16, 24, 32-bits
+	- aucune, compression RLE, compression bitfield
+	- avec ou sans transparence alpha
+
+* Type: PNG
+	- RGB, palette indexée, niveaux de gris
+	- 1, 2, 3, 8, 16, 24-bits
+	- avec ou sans transparence alpha
+
+* Type: JPEG
+	- 8, 24-bits
+
+Tous les formats que j'ai pu générer avec différents logiciels d'images
+ont été testés avec succès.
+Le support BMP/PNG est très complet et devrait ouvrir et afficher tout fichier BMP/PNG.
+
+Si vous arrivez à trouver/générer un fichier BMP/PNG qui ne s'affiche pas correctement,
+merci de me l'envoyer.
+
+
+Format recommandé:
+-----------------
+
+Pour photos:
+
+* TI-Nspire CX:
+  - BMP 16-bits compressé BitField RGB-565
+  - PNG 24-bits RGB
+  - JPEG 24-bits RGB
+
+* TI-Nspire:
+  - BMP 8-bits indexé compressé RLE
+  - PNG 8-bits indexé ou niveaux de gris
+  - JPEG 8-bits grayscale
+
+Pour documents:
+
+* TI-Nspire CX:
+  - BMP 8-bits indexé compressé RLE
+  - PNG 8-bits indexé
+
+* TI-Nspire:
+  - BMP 4-bits indexé  compressé RLE
+  - PNG 4-bits indexé ou niveaux de gris
+
+Bien que tous les formats ci-dessus soient supportés, il est totalement inutile:
+- d'avoir plus de 16-bits
+
+De tels fichiers seront ouverts bien sûr,
+mais vous perdez de l'espace mémoire avec des données inutiles.
+
+Tous les logiciels d'images ne proposent pas la compression RLE.
+Microsoft Paint ne le fait pas.
+Mais GIMP le fait par exemple.
+
+
+Licence:
+-------
+GPL v2.0
+
+
+Auteurs:
+-------
+
+Xavier Andreani: code principal
+
+Avec l'aide de:
+
+* Levak: code du zoom/dezoom
+* JayTe: code d'affichage initial + portage de la bibliothèque libPNG
+* Excale: tests + module résident
+
+
+Versions futures:
+----------------
+
+* Support d'autres formats d'images ou documents:
+- GIF
+- PDF
+
+
+Remerciements:
+-------------
+
+- TI-Planet pour l'hébergement et les encouragements
+- Omnimaga pour les tests et les encouragements
+
+
+Bugs connus:
+-----------
+- 16-bits signed int overflow for big images dimensions
+
+
+Historique:
+----------
+
+4.1 (30/06/2013)
+* rajouté tri automatique des fichiers dans l'explorateur intégré
+* corrigé le support des images PNG indexées transparentes
+
+4.0 (20/05/2013)
+* rajouté un module résident pour lancer mViewer depuis un document TI-Nspire en tapant mv() ou mvl() pour ouvrir directement la dernière image
+* rajouté un fichier de configuration pour enregistrer le chemin de la dernière image ouverte
+* démarre dans le dossier de la dernière image ouverte
+
+3.3 (31/07/2012)
+* optimisations mémoire diverses
+
+
+3.22 (30/07/2012)
+* réactivation du double buffering sur CX, après conformation aux contraintes matérielles (addresse écran alignée sur 8 octets)
+
+3.21 (29/07/2012)
+* désactivation du double buffering sur CX à cause d'un bug aléatoire (tremblements d'écran) lors du changement d'adresse de l'écran
+* amélioration du scrolling sur les images zoomées
+* amélioration de la réactivité du pavé tactile, particulièrement sur les images zoomées
+
+3.2 (26/07/2012)
+* intégration de la bibliothèque libJPEG
+* la mémoire RAM nécessaire pour les données temporaires de décompression des images PNG lors de leur ouverture a encore été optimisée
+* rajout d'un indicateur de progression pendant l'ouverture des images JPEG et PNG opening
+
+3.1 (16/04/2012)
+* la mémoire RAM nécessaire pour les données temporaires de décompression des images PNG lors de leur ouverture a été divisée par 3
+
+3.0 (16/02/2012)
+* ajout du support des Nspire non-CX
+* toutes les opérations écran sont maintenant faites en 16-bits
+* extension de la fonctionnalité de zoom
+* corrigé le support des PNG en niveaux de gris de moins de 4-bits
+* corrigé la position de la barre de scrolling
+* ajouté la fonctionnalité d'extinction d'urgence de l'écran aux CX
+
+2.0 alpha 1(26/01/2012)
+* intégration de la bibliothèque libPNG
+
+1.0 alpha 1(22/01/2012)
+* portage sur CX
+
+3.1 (11/12/2011):
+* corrigé un bug qui empêchait certaines images BMP compressées en RLE d'être affichées,
+	quand le dernier retour charriot était omis
+
+3.0(RC2) (10/03/2010):
+* corrigé un bug qui empêchait certaines images BMP compressées en RLE d'être affichées,
+	lorsque qu'une nouvelle ligne fausse (et inutile) était créée juste avant la fin du fichier
+* corrigé un bug mineur d'affichage dans le navigateur
+
+3.0RC1 (09/03/2010):
+* rajouté des contrôles tactiles, ainsi que des contrôles alternatifs
+	(comme le pavé tactile Nspire a quelques problèmes de sensibilité...)
+
+2.1b (06/03/2010)
+* modifié les contrôles du clavier ClickPad pour être compatibles
+	avec les futurs contrôles du clavier TouchPad
+* rajouté des icônes dans le navigateur
+* supprimé les dossiers "." et ".."
+
+2.0 (06/01/2010):
+* ajout d'un mode 32 couleurs
+* ajout d'une progression pour le chargement
+* possibilité de scroller directement d'un écran
+* conversion plus réaliste des images couleurs en niveaux de gris, basée sur la luminescence
+
+1.0b3	(13/12/2010):
+* corrigé bug si la commande d'échappement 00FF était trouvée dans un bitmap compressé en RLE
+* corrigé bug de caractère perdu lorsque la console texte atteignait le bas de l'écran
+* corrigé bug avec le browser si il y avait plus de 2 pages de fichiers
+
+1.0b2	(12/12/2010):
+* code pour supporter les bitmap non compressés indiquant une taille de données nulle en entête
+
+1.0	(12/12/2010):
+* première version publique
+
+
+
+Xavier Andréani
+andreanx@hotmail.com
